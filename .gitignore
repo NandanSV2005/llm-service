@@ -1,0 +1,15 @@
+# Virtual Environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secret Environment File
+.env
+
+# Database File
+hospital.db
+
+# VS Code settings
+.vscode/

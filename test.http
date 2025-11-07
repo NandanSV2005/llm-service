@@ -1,0 +1,50 @@
+### Test 1: Get Department Info
+POST http://127.0.0.1:8001/api/llm
+Content-Type: application/json
+
+{
+    "call": {},
+    "message": {
+        "payload": {
+            "transcript": "Hi, what are the hours for the cardiology department?"
+        }
+    }
+}
+
+### Test 2: Find Doctors
+POST http://127.0.0.1:8001/api/llm
+Content-Type: application/json
+
+{
+    "call": {},
+    "message": {
+        "payload": {
+            "transcript": "I need to see a heart doctor."
+        }
+    }
+}
+
+### Test 3: Fallback (Nonsense)
+POST http://127.0.0.1:8001/api/llm
+Content-Type: application/json
+
+{
+    "call": {},
+    "message": {
+        "payload": {
+            "transcript": "I'd like to order a large pizza."
+        }
+    }
+}
+### Test 4: Book Appointment
+POST http://127.0.0.1:8001/api/llm
+Content-Type: application/json
+
+{
+    "call": {},
+    "message": {
+        "payload": {
+            "transcript": "Yes, I want to book with Dr. Sarah Connor. My name is Nandan."
+        }
+    }
+}
